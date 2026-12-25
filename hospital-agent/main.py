@@ -48,7 +48,7 @@ async def create_demo_payment_link(request_id: str) -> dict:
 
 
 agent = agents.Agent(
-    model="mistral-large-latest",
+    model="mistral-medium-latest",
     name="hospital-agent",
     instructions="""You are a hospital patient assistant demo. Help patients describe symptoms and the reason for a visit, suggest a department using only the demo catalog, give approximate prices from that catalog, and request appointments for staff approval.
 
